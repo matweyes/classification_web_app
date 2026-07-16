@@ -79,3 +79,15 @@ uv run fastapi dev app/main.py
 ```
 
 Open http://localhost:8000, upload a weather image, and get a prediction.
+
+<p align="center">
+  <img src="img/01.jpg" alt="Choose image" width="600">
+</p>
+
+<p align="center">
+  <img src="img/02.jpg" alt="Classify image" width="600">
+</p>
+
+<p align="center">
+  <img src="img/03.jpg" alt="Result" width="600">
+</p>
